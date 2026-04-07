@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Task1-btu2026</string>
+
+    <!-- Screen 1: Shop -->
+    <string name="shop_title">Shop</string>
+    <string name="chip_clothing">Clothing</string>
+    <string name="car_bmw_name">BMW M3 (F80 generation)</string>
+    <string name="car_mercedes_name">Mercedes-Benz CLA-Class (Second Generation)</string>
+    <string name="car_porsche_name">Porsche 911 GT3 RS (991.1 Generation)</string>
+    <string name="car_ferrari_name">Ferrari 488 Spider</string>
+    <string name="car_bmw_price">$38,000</string>
+    <string name="car_mercedes_price">$46,400</string>
+    <string name="car_porsche_price">$189,000</string>
+    <string name="car_ferrari_price">$260,000</string>
+
+    <!-- Screen 2: Payment -->
+    <string name="payment_title">Payment</string>
+    <string name="contact_info_title">Contact Information</string>
+    <string name="contact_phone">+91987654321</string>
+    <string name="contact_email">gmail@example.com</string>
+    <string name="item_title">Item</string>
+    <string name="item_description">Lorem ipsum dolor sit amet consectetur.</string>
+    <string name="discount_label">5% Discount</string>
+    <string name="shipping_title">Shipping Options</string>
+    <string name="shipping_standard">Standard</string>
+    <string name="shipping_express">Express</string>
+    <string name="shipping_free">FREE</string>
+    <string name="shipping_express_price">$1,700</string>
+    <string name="delivery_date">Delivered on or before Thursday, 23 April 2026</string>
+    <string name="btn_pay">Pay</string>
+
+    <!-- Screen 3: Confirmation -->
+    <string name="done_title">Done!</string>
+    <string name="done_message">You card has been successfully charged</string>
+    <string name="btn_go_first">Go To First Page</string>
+</resources>
